@@ -10,8 +10,10 @@ In my free time? I hack — I make custom hardware, AI/ML systems, and a few sof
 
 **Personal**
 
-An ADC ASIC Chip - https://github.com/Dee-24r/sar-adc
+An SAR ADC ASIC Chip - [https://github.com/Dee-24r/sar-adc](https://github.com/Dee-24r/8-bit-sar-adc-controller)
+
 **Company**
+
 - ML Model - Predicting Job Satisfaction from person-job fit, BTT Project for Swytch https://github.com/Break-Through-Tech/Swytch-2C-predicting-job-satisfaction-from-person-job-fit
   
 ### Couple of finished personal projects
