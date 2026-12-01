@@ -10,7 +10,7 @@ In my free time? I hack — I make custom hardware, AI/ML systems, and a few sof
 
 **Personal**
 
-An SAR ADC ASIC Chip - [https://github.com/Dee-24r/sar-adc](https://github.com/Dee-24r/8-bit-sar-adc-controller)
+An SAR ADC ASIC Chip - [https://github.com/Dee-24r/8-bit-sar-adc-controller](https://github.com/Dee-24r/8-bit-sar-adc-controller)
 
 **Company**
 
