@@ -12,10 +12,6 @@ In my free time? I hack — I make custom hardware, AI/ML systems, and a few sof
 
 An SAR ADC ASIC Chip - [https://github.com/Dee-24r/8-bit-sar-adc-controller](https://github.com/Dee-24r/8-bit-sar-adc-controller)
 
-**Company**
-
-- ML Model - Predicting Job Satisfaction from person-job fit, BTT Project for Swytch https://github.com/Break-Through-Tech/Swytch-2C-predicting-job-satisfaction-from-person-job-fit
-  
 ### Couple of finished personal projects
 
 - A Quiz App - https://github.com/Dee-24r/quiz-me
@@ -29,6 +25,10 @@ An SAR ADC ASIC Chip - [https://github.com/Dee-24r/8-bit-sar-adc-controller](htt
 - A 2D platformer game - https://hack-girl.itch.io/dash - [repo](https://github.com/Dee-24r/Dash)
 - A Personal website - https://dee-24r.github.io/FunmilayoOshebeyo/ - [repo](https://github.com/Dee-24r/FunmilayoOshebeyo)
 - A Split keyboard - https://github.com/Dee-24r/Edge
+
+**Company**
+
+- ML Model - Predicting Job Satisfaction from person-job fit, BTT Project for Swytch https://github.com/Break-Through-Tech/Swytch-2C-predicting-job-satisfaction-from-person-job-fit
 
 ### Past Hackathon Projects
 
